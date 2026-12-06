@@ -1,10 +1,10 @@
 # Tze Foong
 
-Software Engineer based in Singapore, currently building enterprise identity services at Autodesk. Computer Science undergraduate at NUS with a focus on software engineering and AI.
+Software Engineer based in Singapore, previously building enterprise identity services at Autodesk. Computer Science undergraduate at NUS with a focus on software engineering and AI.
 
 ## Overview
 
-- **Currently**: Software Engineer at Autodesk (June 2026 – Present)
+- **Recent**: Software Engineer at Autodesk (June – December 2026)
 - **Education**: B.Comp (Computer Science), National University of Singapore (2024 – Present)
 - **Scholarship**: ASEAN Undergraduate Scholarship
 - **Experience**: 6 roles across software engineering, research, and leadership
@@ -15,7 +15,7 @@ Software Engineer based in Singapore, currently building enterprise identity ser
 
 | Period | Role | Company | Highlights |
 | --- | --- | --- | --- |
-| Jun 2026 – Present | Software Engineer | Autodesk · Singapore | Golang backend for the Enterprise Identity platform (SSO, SAML, OIDC, SCIM); reliability with Catchpoint, Terraform, Dynatrace |
+| Jun – Dec 2026 | Software Engineer | Autodesk · Singapore | Golang backend for the Enterprise Identity platform (SSO, SAML, OIDC, SCIM); multi-agent orchestration system with secure sandboxing and automated alert triaging |
 | Jan – Apr 2026 | Research Assistant (part-time) | NUS · Singapore | CocoLyricist, an AI music and songwriting system for stroke rehabilitation; PyTorch, FastAPI, Next.js |
 | Jan 2025 – Apr 2026 | Software Engineer | Freelance Total Rewards · Singapore | React frontend for an LLM-pipeline-driven HR management system on FastAPI |
 | Jun 2025 – Apr 2026 | Vice President | Raffles Hall Developers · Singapore | Led the engineering team and ran workshops and hackathons; apps and bots used by 700+ residents |

@@ -4,13 +4,13 @@
   "items": [
     {
       "year": "2026",
-      "period": "June - Present",
+      "period": "June - December",
       "position": "Software Engineer",
       "company": "Autodesk · Singapore",
       "logo": "logos/autodesk-logo.png",
       "description": [
-        "Building Golang backend services for Autodesk's Enterprise Identity platform, supporting enterprise SSO and automated provisioning through SAML, OIDC, and SCIM.",
-        "Improving service reliability with Catchpoint, Terraform, and Dynatrace observability across production identity workflows."
+        "Built Golang backend services for Autodesk's Enterprise Identity platform, supporting enterprise SSO and automated provisioning across SAML, OIDC, and SCIM.",
+        "Developed a multi-agent orchestration system with secure sandboxing and automated alert triaging to streamline incident response."
       ],
       "images": [{ "src": "experience/autodesk-photo-1.png", "fit": "contain", "background": "#fff" }]
     },
